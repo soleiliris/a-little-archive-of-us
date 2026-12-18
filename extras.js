@@ -1,24 +1,24 @@
 /* ===================== EDIT ME (extras.js) ===================== */
 const START = "2026-09-19";   // the day you became official
-const BDAY  = "";             // his NEXT birthday as YYYY-MM-DD, e.g. "2027-03-14". Leave "" until you set it.
+const BDAY  = "2027-03-22";             // his NEXT birthday as YYYY-MM-DD, e.g. "2027-03-14". Leave "" until you set it.
 // Letters unlock on their date (your phone/his phone's clock). Add one per monthsary.
 const LETTERS = [
-  { when: "2026-11-19", title: "for our 2nd monthsary", body: ["[write your letter here]"] },
   { when: "2026-12-19", title: "for our 3rd monthsary", body: ["[write your letter here]"] },
   { when: "2027-01-19", title: "for our 4th monthsary", body: ["[write your letter here]"] },
+  { when: "2027-02-19", title: "for our 5th monthsary", body: ["[write your letter here]"] },
   { when: BDAY,         title: "for your birthday",     body: ["[write your letter here]"] },
 ];
 // Swipe slides. Photos must already exist in your folder.
 const SLIDE_TEXT = {
   days: "days of us, counted from 5 AM",
-  strip: "three little frames of us",
-  strip_photos: ["photo12.jpg", "photo5.jpg", "photo2.jpg"],
-  polaroid: "photo4.jpg", polaroid_cap: "[caption for this month]",
-  quote: "[one line about this month, in your words]"
+  strip: "fave pics recently",
+  strip_photos: ["photo18.jpg", "photo19.jpg", "photo20.jpg"],
+  polaroid: "photo17.jpg", polaroid_cap: "[happy 3rd month babyy]",
+  quote: "[]"
 };
 // Monthly highlights you add yourself. media can be a photo or an .mp4 file in your folder.
 const HIGHLIGHTS = [
-  { month: "October 2026", title: "our first monthsary", text: "[what happened this month]", media: "photo5.jpg", by: "iris" }
+  { month: "October 2026", title: "first motmot", text: "[cutest virtual motmot HAHAHA]", media: "video2.mp4", by: "iris" }
 ];
 /* =============================================================== */
 
